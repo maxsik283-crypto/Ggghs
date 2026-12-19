@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "fasttune",
+  "version": "${version}",
+  "name": "FastTune",
+  "description": "Лёгкий клиентский мод оптимизации: снижает нагрузку от частиц, дальних сущностей и лишних эффектов. Клавиша F8 включает/выключает режим.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.fasttune.FastTuneClient"]
+  },
+  "mixins": ["fasttune.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

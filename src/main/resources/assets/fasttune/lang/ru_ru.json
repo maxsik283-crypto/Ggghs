@@ -1,0 +1,6 @@
+{
+  "key.fasttune.toggle": "Вкл/выкл FastTune",
+  "category.fasttune": "FastTune",
+  "message.fasttune.on": "FastTune: ВКЛ",
+  "message.fasttune.off": "FastTune: ВЫКЛ"
+}
